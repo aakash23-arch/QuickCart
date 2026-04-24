@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+supabase
+pydantic
+pydantic-settings
+python-dotenv
+playwright
+rapidfuzz
+apscheduler
+httpx
+redis
